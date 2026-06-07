@@ -1,0 +1,21 @@
+# PlatformIO / Build artifacts
+.pio/
+*.pio
+*.elf
+*.hex
+*.map
+*.lst
+*.o
+
+# VSCode
+.vscode/settings.json
+.vscode/tasks.json
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
