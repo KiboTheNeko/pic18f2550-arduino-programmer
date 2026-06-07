@@ -1,9 +1,3 @@
-
----
-
-# 📄 `PROJECT.md`
-
-```markdown
 # Project Technical Documentation
 
 ## 🧠 Architecture Overview
